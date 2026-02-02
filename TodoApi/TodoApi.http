@@ -1,0 +1,9 @@
+﻿@TodoApi_HostAddress = http://localhost:8080
+
+POST {{TodoApi_HostAddress}}/todos 
+{
+  "Id": 1
+  "Name": "Walk or Run",
+  "IsComplete": true
+}
+###
